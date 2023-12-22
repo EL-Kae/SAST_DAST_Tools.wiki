@@ -1,6 +1,6 @@
 ## Index
 
-1. [Home](https://github.com/VICEMedia/infosec/wiki)
+1. [Home](https://github.com/EL-Kae/SAST_DAST_Tools/wiki)
 2. [GHAS CodeQL for SAST](https://github.com/EL-Kae/SAST_DAST_Tools/wiki/GHAS-CodeQL-for-SAST)
    * [Language Coverage](https://github.com/EL-Kae/SAST_DAST_Tools/wiki/CodeQL-Language-Coverage)
    * [Setup](https://github.com/EL-Kae/SAST_DAST_Tools/wiki/CodeQL-Setup)
