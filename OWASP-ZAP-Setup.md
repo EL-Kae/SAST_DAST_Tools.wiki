@@ -17,7 +17,7 @@ Below is the step by step process to set up our DAST tool on a repo. Advanced se
 
 9. Click on “Set up this workflow” in the “CodeQL Analysis” box.
 
-10. Once in the editor, delete the entire file and replace the content with this [template](https://github.com/EL-Kae/SAST_DAST_Tools/blob/master/.github/workflows/dast.yml) from this repo.
+10. Once in the editor, delete the entire file and replace the content with this [template](https://github.com/EL-Kae/SAST_DAST_Tools/blob/main/.github/workflows/dast.yml) from this repo.
 
 11. This is the master file that should be used in repositories that pertains to a web application. The file should be named "dast.yml".
 
