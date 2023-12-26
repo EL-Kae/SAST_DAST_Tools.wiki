@@ -1,6 +1,6 @@
 ## What is ZAP, DAST and Github Actions?
 
-### [Our main DAST workflow is located here](https://github.com/EL-Kae/SAST_DAST_Tools/blob/master/.github/workflows/dast.yml)
+### [Our main DAST workflow is located here](https://github.com/EL-Kae/SAST_DAST_Tools/blob/main/.github/workflows/dast.yml)
 
 The Zed Attack Proxy (ZAP) is a dynamic application security testing (DAST) tool that scans a live application for security vulnerabilities. This tool is similar to a vulnerability scanner but instead it focuses more on the application layer. For more information on ZAP visit their [website](https://www.zaproxy.org).
 
