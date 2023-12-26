@@ -1,6 +1,6 @@
 Below is a table showing which programming languages are covered by Github's CodeQL tool and which integrations are currently being worked on. Github uses CodeQL to scan source code for security vulnerabilities. CodeQL at the moment only supports: C, C++, C#, GO, Java, JavaScript and Python natively. However with the help of plugins we can use CodeQL to scan for PHP, Ruby, android and iOS source code. Lastly HTML and Typescript are also covered by CodeQL, they fall under the umbrella of the Javascript ecosystem. 
 
-Column 1, the list of "Programming Languages” we use, is pulled from Github, from our repository page. Go [here](https://github.com/orgs/VICEMedia/repositories) and click on the dropdown “Language” to get this list.
+Column 1, is a list of programming languages commonly used. 
 
 Column 2, lists the SAST tool that can cover the programming language. This is based on GitHub's official documentation on CodeQL and plugins.
 [Here](https://help.semmle.com/QL/ql-support/language-support/) is documentation on what CodeQL supports natively.
