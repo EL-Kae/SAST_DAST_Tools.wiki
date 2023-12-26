@@ -3,7 +3,7 @@ Below is a table showing which programming languages are covered by Github's Cod
 Column 1, is a list of programming languages commonly used. 
 
 Column 2, lists the SAST tool that can cover the programming language. This is based on GitHub's official documentation on CodeQL and plugins.
-[Here](https://help.semmle.com/QL/ql-support/language-support/) is documentation on what CodeQL supports natively.
+[Here](https://codeql.github.com/docs/codeql-overview/supported-languages-and-frameworks/) is documentation on what CodeQL supports natively.
 
 Column 3, is the status of the plugin integration.
 
