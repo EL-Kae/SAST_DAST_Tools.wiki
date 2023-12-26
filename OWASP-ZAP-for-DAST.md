@@ -6,7 +6,7 @@ The Zed Attack Proxy (ZAP) is a dynamic application security testing (DAST) tool
 
 DAST is testing a live web application for vulnerabilities, and is different from static application security testing (SAST) where on the source code is scanned. DAST is usually done when the development phase is completed and there is a live environment.
 
-This is implemented in a Github action, Github's CI (continuous integration) tool, in a `.yml` file. These `.yml` files are stored in the `.github/workflow` directory of the project's repository. Once there, the workflow only has access, and only works with, this particular source code. This is why this `.yml` file needs to be placed in all our repositories for full DAST coverage across all our Vice Media Organization.
+This is implemented in a Github action, Github's CI (continuous integration) tool, in a `.yml` file. These `.yml` files are stored in the `.github/workflow` directory of the project's repository. Once there, the workflow only has access, and only works with, this particular source code. This is why this `.yml` file needs to be placed in the repo for DAST coverage.
 
 A `.yml` file defines a workflow. A workflow has jobs, and jobs have steps. 2 jobs in a workflow will run concurrently without knowledge of each other by default. A job runs in a container spun up by Github Actions, 1 job means 1 container. This behavior can be configured to change. A step must either call another workflow from the [Github marketplace](https://github.com/marketplace) using the `uses` key or run a bash script with `run`, then the step finishes. Once all the steps of job finishes the container of that job shutdown.
 
@@ -15,7 +15,7 @@ Below is a breakdown of our Github Action script for DAST using the ZAP Proxy to
 
 Every Github action starts with the scheduler, the block of code that determines when the action runs. Then comes the actual jobs of the workflow. Only one job runs, `zap-full-scan`. The secret `TEST_URL` contains the target URL that ZAP will scan for vulnerabilities. This secret must be set up by the user in Github's Secret Manager for ZAP to run. The steps on how to do that is in the last section of this page. 
 
-If the secret exists a container is spun up and its public IP address is recorded. A ZAP scan will look like an attack by looking at logs. By printing the IP address used by this particular Github Action container we will be able to identify our traffic. ZAP runs with the following customized userAgent `Zapped by the VICE InfoSec Team`. This was also done to identify our own traffic. Once the scan is complete a `.sarif` file is generated and uploaded into Github. The results of the scan can be viewed from the repo's Security tab under "Code Scanning". 
+If the secret exists a container is spun up and its public IP address is recorded. A ZAP scan will look like an attack by looking at logs. By printing the IP address used by this particular Github Action container we will be able to identify our traffic. ZAP runs with the following customized userAgent `Zapped by EL-Kae`. This was also done to identify our own traffic. Once the scan is complete a `.sarif` file is generated and uploaded into Github. The results of the scan can be viewed from the repo's Security tab under "Code Scanning". 
 
 If `TEST_URL` does not exist the run will fail and the error message `TEST_URL does not exist. Please refer to our docs https://github.com/EL-Kae/SAST_DAST_Tools/wiki/OWASP-ZAP-for-DAST#test_url-does-not-exist` will be printed out to the user.
 
