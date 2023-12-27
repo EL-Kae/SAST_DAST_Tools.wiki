@@ -6,7 +6,7 @@ CodeQL is a security tool that scans for anti-patterns in source code that can l
 
 Static application security testing or SAST, is the process of scanning source code for security vulnerabilities. CodeQL is a SAST tool. In this form of testing, the application isn't in a live environment.
 
-This is implemented in a Github action, Github's CI (continuous integration) tool in a `.yml` file. These `.yml` files are stored in the `.github/workflow` directory of the project's repository. Once there, the workflow only has access, and only works with, that particular source code. This is why this `.yml` file needs to be placed in all our repositories for full SAST coverage across all our Github Vice Media Organization. 
+This is implemented in a Github action, Github's CI (continuous integration) tool in a `.yml` file. These `.yml` files are stored in the `.github/workflow` directory of the project's repository. Once there, the workflow only has access, and only works with, that particular source code. This is why this `.yml` file needs to be placed in the repo for SAST coverage. 
 
 A `.yml` file defines a workflow. A workflow has jobs, and a job has steps. 2 jobs in a workflow run concurrently without knowledge of each other by default. A job runs in a container created by Github Actions, 1 job means 1 container. This behavior can be configured to change. A step must either call another workflow from the [Github marketplace](https://github.com/marketplace) using the `uses` key or run a bash script with `run`, then the step finishes. Once all the steps of job finishes the container of that job shutdown.
 
