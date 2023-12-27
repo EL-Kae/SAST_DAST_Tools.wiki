@@ -182,7 +182,7 @@ The static analysis tool [Mobsf](https://mobsf.github.io/Mobile-Security-Framewo
 ```
 
 ## KICS Job for Ansible, Docker, and Terraform
-Just like any programming language, IaC languages can have vulnerabilities and be scanned. The tool [KICS](https://kics.io/) by Checkmarx is used to analyze our Infrastructure as code (IaC). This is done with the Github [marketplace](https://github.com/marketplace/actions/kics-github-action) plugin. Thanks for the free tool Checkmarx. (They were our last SAST tool 🤪). KICS covers Ansible, Docker and Terraform. The job checks for `Dockerfile`, `HCL` and `VCL`. `Dockerfile` is the language (according to Linguist) used for Docker. The HashiCorp Configuration Language or HCL is what's used for Terraform. The Varnish Configuration Language or VCL is used in Ansible.  
+Just like any programming language, IaC languages can have vulnerabilities and be scanned. The tool [KICS](https://kics.io/) by Checkmarx is used to analyze our Infrastructure as code (IaC). This is done with the Github [marketplace](https://github.com/marketplace/actions/kics-github-action) plugin. KICS covers Ansible, Docker and Terraform. The job checks for `Dockerfile`, `HCL` and `VCL`. `Dockerfile` is the language (according to Linguist) used for Docker. The HashiCorp Configuration Language or HCL is what's used for Terraform. The Varnish Configuration Language or VCL is used in Ansible.  
 1. The `Run KICS` step runs KICS with arguments.
 2. `path` is needed to tell KICS where to start scanning. The tool later scans files recursively.
 3. `ignore_on_exit` tells KICS to keep running even if errors are found. By default, KICS stops when it finds a vulnerability.
