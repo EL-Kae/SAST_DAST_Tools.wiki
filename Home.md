@@ -5,19 +5,19 @@ This is where I'll document my SAST and DAST tool. As a security engineer I was 
 ## Why use this tool?
 So... you have meandered into the wiki and now wondering why should I use this tool over the thousands that are available elsewhere. I give you 5 reasons why.
 
-### Security testing automated
+### 1. Security testing automated
 These tool allows your teams to automate application security testing. This tool automating runs security scans and reports findings directly to the developers, removing the security team from the process. The scripts are set to run anytime code is pushed to the main or dev branch and 3 times a year. This can all be changed in the code. Additionally the testing can be run manually. This model scales great, especially if you are bringing in more developers or third party consultants. The only manual step needed is to place the scripts into the repo but this ideally should be done by the developer and they are the owners of the codebase. No words are sweeter than "set it and forget it".
 
-### SARIF Reporting
+### 2. SARIF Reporting
 The main reason I've chose to dedicate time into making these scripts is because all alerts generated gets pushed back into GitHub. This is what sets these tools apart from most other security solutions. At the end of the day it's the software engineers that need to see these alerts and address them. Instead of having them logging into another application, deliver it directly to them to a page they're always on, the repo page of their projects. Yes even for DAST the alerts are converted into SARIF (even though in theory they shouldn't).
 
-### ITS FREE!
+### 3. ITS FREE!
 These tools can be set on any public projects on GitHub for free, just give it a try. For private projects a GitHub Advanced Security license is needed.
 
-### A wide range of languages are covered
+### 4. More languages supported
 These scripts are just aggregators of different tools. The underlying tools are popular open source scanners listed [here](https://github.com/EL-Kae/SAST_DAST_Tools/wiki/CodeQL-Language-Coverage). These are tested and recommended by both GitHub and GitLab. Yes I just (shamelessly) copied and pasted GitLab's game plan from [here](https://docs.gitlab.com/ee/user/application_security/sast/#supported-languages-and-frameworks).
 
-### QA
+### 5. QA
 CodeQL can scan for quality assurance related findings in addition to security vulnerabilities. This is good if you don't have an in-house QA team or have to rely on a third party. Developers can use this to find their own errors first and cut down the time it takes to go to production. Of course the downside if you opt for this is your tool generates more alerts. 
 
 ## Restrictions
