@@ -14,7 +14,7 @@ The main reason I've chose to dedicate time into making these scripts is because
 ### 3. ITS FREE!
 These tools can be set on any public projects on GitHub for free, just give it a try. For private projects a GitHub Advanced Security license is needed.
 
-### 4. More languages supported
+### 4. Supports over 20 programming languages
 These scripts are just aggregators of different tools. The underlying tools are popular open source scanners listed [here](https://github.com/EL-Kae/SAST_DAST_Tools/wiki/CodeQL-Language-Coverage). These are tested and recommended by both GitHub and GitLab. All tools are from verified creators not just some person in their basement. To be honest, I just (shamelessly) copied GitLab's [game plan](https://docs.gitlab.com/ee/user/application_security/sast/#supported-languages-and-frameworks) 😈 .
 
 ### 5. QA
