@@ -18,7 +18,7 @@ These tools can be set on any public projects on GitHub for free, just give it a
 These scripts are just aggregators of different tools. The underlying tools are popular open source scanners listed [here](https://github.com/EL-Kae/SAST_DAST_Tools/wiki/CodeQL-Language-Coverage). These are tested and recommended by both GitHub and GitLab. Yes I just (shamelessly) copied GitLab's [game plan](https://docs.gitlab.com/ee/user/application_security/sast/#supported-languages-and-frameworks).
 
 ### 5. QA
-CodeQL can scan for quality assurance related findings in addition to security vulnerabilities. This is good if you don't have an in-house QA team or have to rely on a third party. Developers can use this to find their own errors first and cut down the time it takes to go to production. Of course the downside if you opt for this is your tool generates more alerts. 
+CodeQL can scan for quality assurance related findings in addition to security vulnerabilities. This is good if you don't have an in-house QA team or have to rely on a third party. Developers can use this to find their own errors first and cut down the time it takes to go to production. Just like with the security alerts, the QA alerts are pushed back into the repo page. Of course the downside if you opt for this is your tool generates more alerts. 
 
 ## Restrictions
 As mentioned in the "I can't believe its free" section, its only free for public projects. Furthermore its only for projects living in GitHub. For Bitbucket there is always SonarQube and you're lucky if you and/or your company is already on GitLab 🙄. Really who uses anything else other than these 3?
