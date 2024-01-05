@@ -1,6 +1,6 @@
 ## What is CodeQL, SAST and Github Actions?
 
-### [Our main SAST workflow is located here](https://github.com/EL-Kae/SAST_DAST_Tools/blob/master/.github/workflows/sast.yml)
+### [Our main SAST workflow is located here](https://github.com/EL-Kae/SAST_DAST_Tools/blob/main/.github/workflows/sast.yml)
 
 CodeQL is a security tool that scans for anti-patterns in source code that can lead to a security vulnerability. This tool is provided by our Github Advanced Security (or GHAS) license. [Here](https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/about-code-scanning) is Github's official documentation on code scanning with CodeQL.
 
